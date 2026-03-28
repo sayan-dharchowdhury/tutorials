@@ -1,0 +1,74 @@
+{
+  "expo": {
+    "name": "Spark",
+    "slug": "spark-dating-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF4B6E"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.spark.datingapp",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Allow Spark to access your photos to upload a profile picture.",
+        "NSCameraUsageDescription": "Allow Spark to access your camera to take a profile photo.",
+        "NSLocationWhenInUseUsageDescription": "Allow Spark to use your location to find nearby matches.",
+        "NSFaceIDUsageDescription": "Use Face ID to securely log in to Spark."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF4B6E"
+      },
+      "package": "com.spark.datingapp",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-notifications",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 34,
+            "buildToolsVersion": "34.0.0"
+          },
+          "ios": {
+            "deploymentTarget": "15.1"
+          }
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Spark to access your photos.",
+          "cameraPermission": "Allow Spark to take photos."
+        }
+      ]
+    ],
+    "scheme": "spark",
+    "extra": {
+      "eas": {
+        "projectId": "YOUR_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
